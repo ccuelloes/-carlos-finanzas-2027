@@ -9,7 +9,10 @@ Aplicación web instalable (PWA) en español. No requiere servidor de datos, reg
 5. Ve a Ajustes y carga tu configuración privada (archivo JSON separado), o introduce manualmente tus importes, saldos y fechas. **No subas el JSON privado a GitHub.**
 
 ## Uso
-- Registra ingresos, gastos, pagos de tarjeta y transferencias cuando ocurren.
+- Registra ingresos, gastos en efectivo/débito, compras a crédito, pagos de tarjeta y transferencias cuando ocurren.
+- Ajustes → Mis tarjetas de crédito: añade cada tarjeta con nombre, deuda de apertura, pago previsto y fin de promoción. Guarda la configuración. Una compra a crédito aumenta la deuda y el gasto; un pago reduce la deuda y el efectivo, sin volver a contar el gasto.
+- La versión 2.1 migra automáticamente datos y respaldos de versión 2: conserva la deuda de apertura y los pagos anteriores en «Tarjeta anterior». Renómbrala o redistribuye los saldos de apertura y reasigna pagos históricos si corresponde; no registres nuevamente importes ya incluidos. Las compras antiguas registradas como gasto se mantienen como efectivo hasta que las edites.
+- El flujo de efectivo del periodo excluye compras a crédito e incluye pagos. Los gastos por categoría incluyen compras a crédito; el presupuesto muestra los pagos aparte. Las provisiones de efectivo estimadas incluyen consumo pendiente y pagos previstos pendientes.
 - En Resumen cambia entre semana (lunes a domingo), mes y año. El remanente del periodo no es un saldo bancario.
 - La cifra de dinero libre es el saldo disponible inicial + movimientos registrados hasta hoy, menos las provisiones que faltan del mes actual. No considera ingresos futuros y solo es exacta si registras todos tus movimientos.
 - El presupuesto compara gastos registrados con tu plan mensual. El ingreso previsto se calcula con cuatro cheques para evitar contar con cheques adicionales.
